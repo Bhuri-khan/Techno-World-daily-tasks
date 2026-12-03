@@ -19,7 +19,7 @@ def add_new_contect():
         total_marks += total
 
         obtained_marks += marks
-        percentage = (obtained_marks / total_marks) * 100
+        percentage = (total_marks / obtained_marks) * 100
         
         dictionary={
             "name":name,

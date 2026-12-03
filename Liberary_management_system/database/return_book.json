@@ -1,0 +1,18 @@
+[
+    {
+        "book_id": "0b41",
+        "book_name": "history",
+        "price": 200.0,
+        "quantity": 1,
+        "available_quantity": 1,
+        "added_date": "2026-11-27"
+    },
+    {
+        "book_id": "ea29",
+        "book_name": "python",
+        "price": 200.0,
+        "quantity": 2,
+        "available_quantity": 6,
+        "added_date": "2026-11-28"
+    }
+]

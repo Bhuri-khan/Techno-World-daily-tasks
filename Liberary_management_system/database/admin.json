@@ -1,0 +1,13 @@
+[
+    {
+        "student_id": "a2181",
+        "name": "bhuri",
+        "age": "20",
+        "address": "dholpur",
+        "qualification": "ba",
+        "mobile": "9887080169",
+        "email": "bhuri@gmail.com",
+        "password": "1234567",
+        "role": "admin"
+    }
+]

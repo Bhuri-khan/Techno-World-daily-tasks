@@ -1,0 +1,35 @@
+[
+    {
+        "student_id": "79c6f827-b185-49be-b2af-8580f02ddb7e",
+        "name": "zeenat",
+        "age": 20,
+        "address": "dholpur",
+        "qualification": "ba",
+        "mobile": 987654321,
+        "email": "zeenat@gmail.com",
+        "password": "1234567",
+        "role": "student"
+    },
+    {
+        "student_id": "fa12f",
+        "name": "danish",
+        "age": "19",
+        "address": "dholpur",
+        "qualification": "BA",
+        "mobile": "8583897375",
+        "email": "danish@gmail.com",
+        "password": "988757",
+        "role": "student"
+    },
+    {
+        "student_id": "3ac7a",
+        "name": "yesna",
+        "age": "20",
+        "address": "dholpur",
+        "qualification": "ba",
+        "mobile": "9887080169",
+        "email": "yesna@gmail.com",
+        "password": "1234567",
+        "role": "student"
+    }
+]

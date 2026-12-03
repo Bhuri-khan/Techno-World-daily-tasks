@@ -19,5 +19,19 @@
         "total_marks": 90,
         "obatained": 100,
         "percentage": 111.11111111111111
+    },
+    {
+        "name": "bhuri",
+        "subject": "hindi",
+        "total_marks": 90,
+        "obatained": 100,
+        "percentage": 111.11111111111111
+    },
+    {
+        "name": "bhuri",
+        "subject": "hindi",
+        "total_marks": 90,
+        "obatained": 100,
+        "percentage": 90.0
     }
 ]
